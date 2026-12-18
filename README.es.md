@@ -1,4 +1,4 @@
-![FreelaTracker — Gestión de propuestas freelance por AnduxTech](./freelatracker-banner.webp)
+![FreelaTracker — Freelance Proposal Management by AnduxTech](./freelatracker-banner.jpeg)
 
 <p align="center"><a href="./README.md">English</a> · <strong>Español</strong></p>
 
